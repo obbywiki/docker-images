@@ -21,10 +21,10 @@
   },
   "php": {
     "base": "debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
-    "built_at": "2026-11-24T10:59:52Z",
-    "commit": "3b25f4162a9bd144d3f447d03cb8fe16c0d2c9cc",
+    "built_at": "2026-12-08T05:32:15Z",
+    "commit": "601e3d72b97ca388b5161cbf19587ad6d6f306f3",
     "config": "3156288e638d",
-    "digest": "sha256:e6e383a5ccbc8e8730d45da9cb6a28b2881fadff3cfbc4f49fd10caf5dfcd543",
+    "digest": "sha256:3c4b442d2eec08e45fe7889036e6cc628b75b0c68d7c2e9a6907305bd0e027a2",
     "image": "ghcr.io/obbywiki/php",
     "tags": [
       "8.5.13-fpm-trixie",
@@ -33,7 +33,7 @@
       "8.5-fpm"
     ],
     "trees": {
-      "8.5/trixie/fpm": "cd72cd3f8e3ae9de21cefc39dfe4656e0ebd21f6"
+      "8.5/trixie/fpm": "3418f7458f60141ad836d68d5bda816a67433628"
     },
     "upstream": "https://github.com/docker-library/php.git",
     "version": "8.5.13"
