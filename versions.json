@@ -1,23 +1,23 @@
 {
   "nginx": {
     "base": "alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
-    "built_at": "2026-11-24T01:13:44Z",
-    "commit": "d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e",
+    "built_at": "2026-12-10T05:57:37Z",
+    "commit": "0f97ccfcfb9b2c1947583e741d33ee2535953ffa",
     "config": "5af7b0b4c3f1",
-    "digest": "sha256:4dab97c2400ee6ea1cc02e40ff2a579ea450eb29a5bc69c643140e5cde46f5d9",
+    "digest": "sha256:4c5492b245853d33ed57e0e6905eed174acdf2aac46642d5def1fc85bcd7070c",
     "image": "ghcr.io/obbywiki/nginx",
     "tags": [
-      "1.31.10-alpine",
+      "1.31.11-alpine",
       "1.31-alpine",
       "mainline-alpine",
       "alpine"
     ],
     "trees": {
-      "mainline/alpine": "671b09a2abff8df0593bb97a9870b5c10b491b32",
-      "mainline/alpine-slim": "77657fa585fa38e45a0590552c5436146bc19f7e"
+      "mainline/alpine": "25a125202cffe06464ab32af5fbb0d365a291bfc",
+      "mainline/alpine-slim": "83c75068b02bdd1a8e75949dfd187c74f9a130a6"
     },
     "upstream": "https://github.com/nginx/docker-nginx.git",
-    "version": "1.31.10"
+    "version": "1.31.11"
   },
   "php": {
     "base": "debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
