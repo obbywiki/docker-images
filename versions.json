@@ -20,11 +20,11 @@
     "version": "1.31.11"
   },
   "php": {
-    "base": "debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
-    "built_at": "2026-12-19T06:19:51Z",
+    "base": "debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+    "built_at": "2026-12-20T22:25:24Z",
     "commit": "2e2631b4be576f69de4b390f3d168a06580231cc",
     "config": "3156288e638d",
-    "digest": "sha256:a3a53ccc7602e857bbaf9ace8e2b939138cbcc370459915715b3cf232c0eafd7",
+    "digest": "sha256:9a684a3ca1bec0afce42df6380a30418759ac60b52ceca7afdb38d67cfbd9621",
     "image": "ghcr.io/obbywiki/php",
     "tags": [
       "8.5.14-fpm-trixie",
